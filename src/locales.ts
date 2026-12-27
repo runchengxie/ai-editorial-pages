@@ -8,3 +8,8 @@ export const magazineLocales={
  en:{rangeSeparator:'to',daily:'Daily',weekly:'Weekly',overview:'At a glance',finance:'Research & financial workflows',development:'Development & data',general:'AI updates',related:'Related updates',briefs:'In brief',outlook:'Coming up',sources:'Sources',archives:'Past editions',automatic:'Automatically compiled · not human-reviewed',coverage:'Coverage',generated:'Compiled',original:'Read source',feedEvidence:'Source summary',articleEvidence:'Source article',note:'Workflow idea',export:'Download publication HTML',subscribe:'RSS',limitations:'This edition summarizes the linked sources. Publisher claims are attributed. Workflow suggestions are based on source material. This site has not tested them hands-on. Follow source links to check details.',latestDaily:'Latest daily',latestWeekly:'Latest weekly'},
  'zh-CN':{rangeSeparator:'至',daily:'日报',weekly:'周报',overview:'一览',finance:'投研与财报',development:'开发与数据',general:'AI 动态',related:'拾遗',briefs:'掠影',outlook:'前瞻',sources:'原始来源',archives:'往期刊物',automatic:'自动整理 · 未经人工审核',coverage:'收录时间',generated:'整理时间',original:'阅读原文',feedEvidence:'基于来源摘要',articleEvidence:'基于来源原文',note:'使用建议',export:'下载发布用 HTML',subscribe:'RSS 订阅',limitations:'本期根据所列来源自动整理。发布方的说法会注明出处。本站依据资料提出使用建议，未开展实际测试。具体细节请通过原文核对。',latestDaily:'最新日报',latestWeekly:'最新周报'}
 }as const;
+
+export const eventLocales = {
+ en: {title:'Company events',disputed:'Disputed',other:'简体中文',available:'First available',review:'Reviewed'},
+ 'zh-CN': {title:'企业事件',disputed:'存在反证',other:'English',available:'首次可用',review:'审核时间'}
+} as const;

@@ -52,3 +52,20 @@ test('legacy archives disclose paused publication in both languages',()=>{
   assert.ok(!html.includes('08:17'));
  }
 });
+
+import {events} from '../src/events.ts'
+test('events reject private fields, old schemas and stale reviews before rendering bilingual RSS',()=>{
+ const now=new Date('2026-02-02T00:00:00.000Z')
+ const row={source:'https://example.org/a',available:now.toISOString(),en:'A & B','zh-CN':'甲乙',disputed:true}
+ const v={schema:'reviewed-events.v1',reviewed_at:now.toISOString(),items:[row]}
+ const files=events(v,now)
+ assert.match(files['events.en.html'],/events.zh-CN.html/)
+ assert.match(files['events.zh-CN.html'],/events.en.html/)
+ assert.match(files['events.en.xml'],/A &amp; B/)
+ assert.match(files['events.zh-CN.xml'],/存在反证/)
+ for(const change of [{note:'internal'},{source:'https://example.org/a?secret=x'},{source:'javascript:void(0)'}]){
+  assert.throws(()=>events({...v,items:[{...row,...change}]},now))
+ }
+ assert.throws(()=>events({...v,schema:'v0'},now))
+ assert.throws(()=>events(v,new Date('2026-02-04')))
+})

@@ -22,3 +22,5 @@ npm run build -- --fixture --out /tmp/research-desk-pages-preview
 ```
 
 安装 Playwright Chromium 后运行 `npm run test:browser`。CI 检查数据格式、类型和浏览器行为，main 检查通过后才能发布。源码采用 MIT 许可，文章内容属于原作者。参见 [LICENSE](LICENSE) 和[来源说明](NOTICE)。
+
+本地预览使用[审核投影](https://github.com/runchengxie/research-desk/blob/main/docs/disclosures.zh-CN.md)和仓库外的新目录，运行 `npm run build -- --fixture --events "$projection" --out "$new_directory"`。打开 events.zh-CN.html 或 events.en.html，两种语言分别有 RSS。多余字段、不安全链接或超过 24 小时的审核会在渲染前中止。现有发布流程没有启用此选项。

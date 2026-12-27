@@ -22,3 +22,5 @@ npm run build -- --fixture --out /tmp/research-desk-pages-preview
 ```
 
 Run `npm run test:browser` after installing Playwright Chromium. CI covers contract, type and browser checks before main can publish. Source code is MIT-licensed; article content belongs to its publishers. See [LICENSE](LICENSE) and [attribution](NOTICE).
+
+For a private preview run `npm run build -- --fixture --events "$projection" --out "$new_directory"` with a [reviewed events file](https://github.com/runchengxie/research-desk/blob/main/docs/disclosures.md) and a fresh external directory. Open events.en.html or events.zh-CN.html. Both have separate RSS feeds. Unknown fields, unsafe links and reviews older than 24 hours fail before rendering. The existing publication workflow does not enable this option.
