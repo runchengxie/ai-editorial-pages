@@ -10,20 +10,20 @@ npm test
 npm run typecheck
 npx playwright install chromium
 npm run test:browser
-npm run build -- --fixture --out /tmp/ai-editorial-pages-preview
+npm run build -- --fixture --out /tmp/research-desk-pages-preview
 # 读取并校验实际公开的引擎数据：
-npm run build -- --out /tmp/ai-editorial-pages-live
+npm run build -- --out /tmp/research-desk-pages-live
 ```
 
 输出目录必须位于仓库之外，包括符号链接解析后的目录。本地留存产物放在 DATA_ROOT/ai-editorial-pages/，临时预览可用 /tmp 下的任务目录。不要发布 `--fixture` 样例。`--input <外部 JSON 文件>` 可用于复现数据契约评测。
 
 ## 生产发布
 
-GitHub Pages 使用 Actions 发布源。探索阶段 `Publish website` 只允许手动运行，不按时钟或源码检查成功自动发布。需要发布时再执行 `gh workflow run pages.yml --repo runchengxie/ai-editorial-pages --ref main`。引擎明确发布刊物时也会触发这一手动工作流。所有入口都核对当前网页提交的 push 检查已经成功。临时 GitHub 令牌只用于读取本仓库检查和部署 Pages。源数据走公开 HTTPS，不需要跨仓库密钥。
+GitHub Pages 使用 Actions 发布源。探索阶段 `Publish website` 只允许手动运行，不按时钟或源码检查成功自动发布。需要发布时再执行 `gh workflow run pages.yml --repo runchengxie/research-desk-pages --ref main`。引擎明确发布刊物时也会触发这一手动工作流。所有入口都核对当前网页提交的 push 检查已经成功。临时 GitHub 令牌只用于读取本仓库检查和部署 Pages。源数据走公开 HTTPS，不需要跨仓库密钥。
 
 构建前先校验数据。读取失败、格式错误或最新数据超过 48 小时时停止部署，保留旧站。引擎延迟时，网站可能继续使用最近一份有效数据，直到下次任务执行。请查看网页上的源数据生成时间。发布时间不代表人工审核或事实核验。文章标题保持原文，界面默认英文，可明确切换中文并记住选择。
 
-自动刷新保持暂停。引擎提供[手动检查、生成、发布和以后恢复定时任务的步骤](https://github.com/runchengxie/ai-editorial/blob/main/docs/magazine.zh-CN.md#手动探索自动化暂停)。恢复云端定时需明确修改并评审代码。长期暂停后先刷新源数据，不能绕过新鲜度检查。
+自动刷新保持暂停。引擎提供[手动检查、生成、发布和以后恢复定时任务的步骤](https://github.com/runchengxie/research-desk/blob/main/docs/magazine.zh-CN.md#手动探索自动化暂停)。恢复云端定时需明确修改并评审代码。长期暂停后先刷新源数据，不能绕过新鲜度检查。
 
 ## 仓库拆分
 

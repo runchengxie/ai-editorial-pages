@@ -2,7 +2,7 @@
 
 [简体中文](magazine.zh-CN.md)
 
-The website now displays source-linked daily articles and complete-week digests, with an overview, grouped numbered features, related updates, briefs, dated outlook and a source bibliography. The independent [engine](https://github.com/runchengxie/ai-editorial/blob/main/docs/magazine.md) gathers evidence and generates prose through its locally logged-in Codex worker. Reader requests never invoke a model.
+The website now displays source-linked daily articles and complete-week digests, with an overview, grouped numbered features, related updates, briefs, dated outlook and a source bibliography. The independent [engine](https://github.com/runchengxie/research-desk/blob/main/docs/magazine.md) gathers evidence and generates prose through its locally logged-in Codex worker. Reader requests never invoke a model.
 
 The design follows the supplied article reference: a narrow white column,15px/30px body typography,22px centered section headings,20px numbered article headings, navy accents, fine separators, restrained technical-term highlights and generous paragraph spacing. Artwork/screenshots from that article are not copied. Public text is escaped; identifiers, URLs and references are independently validated before rendering.
 
@@ -21,7 +21,7 @@ npm ci --no-audit --no-fund
 npm test
 npm run typecheck
 npm run test:browser
-npm run build -- --fixture --out /tmp/ai-editorial-magazine-preview
+npm run build -- --fixture --out /tmp/research-desk-magazine-preview
 # Reproduce a paired producer/reader evaluation with external files:
 npm run build -- --input <v1-editions-json> --magazine-input <v2-library-json> --out <external-output-dir>
 ```

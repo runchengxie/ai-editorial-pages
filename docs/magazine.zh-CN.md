@@ -2,7 +2,7 @@
 
 [English](magazine.md)
 
-网站展示带来源引用的每日文章和完整周报，包含一览、分组编号正文、拾遗、掠影、前瞻和来源目录。独立的[引擎](https://github.com/runchengxie/ai-editorial/blob/main/docs/magazine.zh-CN.md)负责收集材料，通过本机已登录的 Codex 生成正文，读者打开网页不会触发模型调用。
+网站展示带来源引用的每日文章和完整周报，包含一览、分组编号正文、拾遗、掠影、前瞻和来源目录。独立的[引擎](https://github.com/runchengxie/research-desk/blob/main/docs/magazine.zh-CN.md)负责收集材料，通过本机已登录的 Codex 生成正文，读者打开网页不会触发模型调用。
 
 版式参考指定文章，采用窄栏白底、15px正文与30px行高、22px居中栏目标题、20px编号新闻标题、深蓝强调色、细分隔线、克制的技术名词底色和较疏的段落间距。不复制参考文章的截图与图片。显示前会转义文本，独立检查标识、网址和引用关系。
 
@@ -21,7 +21,7 @@ npm ci --no-audit --no-fund
 npm test
 npm run typecheck
 npm run test:browser
-npm run build -- --fixture --out /tmp/ai-editorial-magazine-preview
+npm run build -- --fixture --out /tmp/research-desk-magazine-preview
 # 用仓库外文件复现引擎与网页的联合评测：
 npm run build -- --input <v1-editions-json> --magazine-input <v2-library-json> --out <external-output-dir>
 ```

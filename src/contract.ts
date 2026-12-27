@@ -7,7 +7,7 @@ export interface Edition {
  date: string; generatedAt: string; windowDays: 7;
  sources: {sourceId:string;sourceName:string;ok:boolean}[]; items:DailyItem[];
 }
-export const SOURCE_URL = 'https://runchengxie.github.io/ai-editorial/editions.json';
+export const SOURCE_URL = 'https://runchengxie.com/research-desk/editions.json';
 export const CONTRACT_VERSION = 1;
 const DAY = 86_400_000;
 const MAX_BYTES = 2_000_000;
