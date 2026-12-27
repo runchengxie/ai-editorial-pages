@@ -6,7 +6,7 @@ Every build requires both the source-link editions v1 feed and the article libra
 
 ## Source-link editions v1
 
-The canonical [editions v1 contract](https://github.com/runchengxie/ai-editorial/blob/main/docs/daily-brief-v1.md) is owned by the producer. This consumer independently validates the existing public `https://runchengxie.github.io/ai-editorial/editions.json` endpoint and never downloads source code from that repository.
+The canonical [editions v1 contract](https://github.com/runchengxie/research-desk/blob/main/docs/daily-brief-v1.md) is owned by the producer. This consumer independently validates the existing public `https://runchengxie.com/research-desk/editions.json` endpoint and never downloads source code from that repository.
 
 Accepted data contains 1–30 dated editions, each with a canonical UTC generation timestamp, Shanghai date, seven-day selection window, source status list and 1–8 public entries. Entries contain original title, HTTP(S) URL, publication time, source ID/name and finance/development/general audience. Unknown fields are removed before rendering or publishing JSON.
 

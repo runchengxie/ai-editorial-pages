@@ -6,7 +6,7 @@
 
 ## 信源链接版 v1
 
-[editions v1 标准](https://github.com/runchengxie/ai-editorial/blob/main/docs/daily-brief-v1.md)由引擎维护。消费端独立校验现有公开端点 `https://runchengxie.github.io/ai-editorial/editions.json`，不下载引擎源码。
+[editions v1 标准](https://github.com/runchengxie/research-desk/blob/main/docs/daily-brief-v1.md)由引擎维护。消费端独立校验现有公开端点 `https://runchengxie.com/research-desk/editions.json`，不下载引擎源码。
 
 数据包含 1至30 期简报，每期有规范 UTC 生成时间、上海日期、七天筛选窗口、信源状态和 1至8 条公开链接。每条链接包含原标题、HTTP(S) 地址、发布时间、信源 ID 与名称，以及投研、开发或综合分类。未知字段在渲染和输出 JSON 前移除。
 
